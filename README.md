@@ -1,5 +1,7 @@
 # Noctilume
 
+**Report the light. Win back the night.**
+
 A web app for reporting, mapping and following up light pollution incidents, such as streetlights without an upward shield, floodlights aimed at homes or signs left on all night.
 
 ![Noctilume demo: incident map of central Madrid with the list of reports and their status](docs/demo.jpg)
